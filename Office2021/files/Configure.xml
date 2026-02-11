@@ -1,0 +1,18 @@
+<Configuration>
+<Add SourcePath="D:\Nueva carpeta (2)\office 2019 y 2021\Office2021\" OfficeClientEdition="64" Channel="PerpetualVL2021" Version="16.0.14332.20145">
+    <Product ID="Proplus2019Retail">
+      <Language ID="es-ES" />
+      <ExcludeApp ID="OneDrive" />
+    </Product>
+    <Product ID="ProjectPro2019Retail">
+      <Language ID="es-ES" />
+      <ExcludeApp ID="OneDrive" />
+    </Product>
+    <Product ID="VisioPro2019Retail">
+      <Language ID="es-ES" />
+      <ExcludeApp ID="OneDrive" />
+    </Product>
+</Add>
+<Display Level="Full" AcceptEULA="TRUE" />
+<Updates Enabled="TRUE" Channel="PerpetualVL2021" />
+</Configuration>
